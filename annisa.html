@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Digital - M. Annisa Attariq</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #ff1493, #ff69b4, #ffc0cb);
+      min-height:100vh;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .portfolio{
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(12px);
+      border:1px solid rgba(255,255,255,0.2);
+      border-radius:30px;
+      overflow:hidden;
+      box-shadow:0 10px 40px rgba(0,0,0,0.25);
+      animation:muncul 1s ease;
+    }
+
+    @keyframes muncul{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .header{
+      background: linear-gradient(135deg, #ff1493, #ff4da6);
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .header img{
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      border:5px solid white;
+      object-fit:cover;
+      margin-bottom:20px;
+      box-shadow:0 0 25px rgba(255,255,255,0.8);
+    }
+
+    .header h1{
+      font-size:40px;
+      margin-bottom:10px;
+      letter-spacing:1px;
+    }
+
+    .header p{
+      font-size:18px;
+      opacity:0.95;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 30px;
+      background:white;
+      color:#ff1493;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ff1493;
+      color:white;
+      transform:scale(1.05);
+    }
+
+    .content{
+      padding:40px;
+    }
+
+    .title{
+      text-align:center;
+      font-size:32px;
+      margin-bottom:30px;
+      color:white;
+    }
+
+    .bio{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+      margin-bottom:40px;
+    }
+
+    .bio-box{
+      background: rgba(255,255,255,0.15);
+      padding:20px;
+      border-radius:18px;
+      border-left:5px solid #fff;
+      transition:0.3s;
+    }
+
+    .bio-box:hover{
+      background: rgba(255,192,203,0.35);
+      transform:translateY(-5px);
+    }
+
+    .bio-box h3{
+      margin-bottom:10px;
+      color:white;
+    }
+
+    .bio-box p{
+      color:#fff;
+      line-height:1.6;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.15);
+      border-radius:20px;
+      padding:25px;
+      transition:0.4s;
+      border:1px solid rgba(255,255,255,0.2);
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      background: rgba(255,192,203,0.35);
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .card h2{
+      color:white;
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .card p{
+      line-height:1.8;
+      color:#fff;
+      font-size:15px;
+    }
+
+    .footer{
+      text-align:center;
+      padding:25px;
+      border-top:1px solid rgba(255,255,255,0.15);
+      font-size:14px;
+      color:white;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+
+      .header h1{
+        font-size:30px;
+      }
+
+      .title{
+        font-size:26px;
+      }
+
+      .content{
+        padding:25px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="portfolio">
+
+      <div class="header">
+
+        <img src="annisa.jpg" alt="Foto Profil">
+
+        <h1>M. ANNISA ATTARIQ</h1>
+
+        <p>X TKJ 2 • Teknik Komputer Dan Jaringan</p>
+        <p>SMKN 10 MAKASSAR</p>
+
+        <a href="#" class="btn">PORTOFOLIO DIGITAL</a>
+
+      </div>
+
+      <div class="content">
+
+        <h2 class="title">BIODATA SINGKAT</h2>
+
+        <div class="bio">
+
+          <div class="bio-box">
+            <h3>Nama</h3>
+            <p>M. Annisa Attariq</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Umur</h3>
+            <p>16 Tahun</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Tempat, Tanggal Lahir</h3>
+            <p>Makassar, 24 Februari 2010</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Alamat Rumah</h3>
+            <p>Minasaupa</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Kelas</h3>
+            <p>X TKJ 2</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Asal Sekolah</h3>
+            <p>SMKN 10 MAKASSAR</p>
+          </div>
+
+        </div>
+
+        <div class="grid">
+
+          <div class="card">
+            <h2>Tentang Saya</h2>
+
+            <p>
+              Halo! Saya M. Annisa Attariq, seorang siswi dari jurusan Teknik Komputer Dan Jaringan 
+              di SMKN 10 Makassar. Saya memiliki ketertarikan pada dunia teknologi, komputer, 
+              dan perkembangan digital modern. Saya suka belajar hal baru dan ingin terus 
+              meningkatkan kemampuan saya di bidang teknologi informasi.
+            </p>
+          </div>
+
+          <div class="card">
+            <h2>Prinsip Hidup</h2>
+
+            <p>
+              “Tetap percaya diri, terus belajar, dan jangan pernah menyerah dalam meraih impian.”
+            </p>
+          </div>
+
+          <div class="card">
+            <h2>Motivasi</h2>
+
+            <p>
+              Saya percaya bahwa kesuksesan dapat diraih dengan kerja keras, doa, dan semangat 
+              pantang menyerah. Saya ingin menjadi pribadi yang sukses dan bisa membanggakan 
+              keluarga serta berguna bagi banyak orang.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="footer">
+        © 2026 Portofolio Digital | M. Annisa Attariq
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
